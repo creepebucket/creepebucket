@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+有一些自己玩的小项目, 希望你喜欢~
+qq:3327018890 creepebucket@linux.do
+
 <!--
 **creepebucket/creepebucket** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
